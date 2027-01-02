@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KubeJS recipe generator · RecipeStudio</title>
+<meta name="description" content="Make KubeJS recipes without writing the script: lay out shaped, shapeless, smelting, stonecutting and smithing recipes, then export a server script for 1.20.1 or 1.21.">
+<meta property="og:title" content="KubeJS recipe generator">
+<meta property="og:description" content="Make KubeJS recipes without writing the script: lay out shaped, shapeless, smelting, stonecutting and smithing recipes, then export a server script for 1.20.1 or 1.21.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;600;700&amp;family=IBM+Plex+Mono&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="site-config.js"></script>
+<link rel="canonical" href="https://recipestudio.dev/kubejs-recipe-generator.html">
+<meta property="og:url" content="https://recipestudio.dev/kubejs-recipe-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RecipeStudio">
+<meta property="og:image" content="https://recipestudio.dev/img/crafting.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./"><img src="icon.png" alt="">RECIPESTUDIO</a><nav class="links" aria-label="Main"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#faq">FAQ</a><a class="btn primary" href="./#download">Download</a></nav></div></header>
+<main class="legal guide">
+<p class="eyebrow">Guide</p>
+<h1>Make KubeJS recipes without writing the script</h1>
+<p>KubeJS lets a modpack add its own recipes with a script. Writing one recipe is easy; keeping track of two hundred isn't. In RecipeStudio you lay the recipes out on a board, and it writes the script.</p>
+<div class="frame zoom"><img src="img/crafting.png" alt="Recipes on the RecipeStudio crafting board, connected to their ingredients" loading="lazy"></div>
+<h2>1. Lay out the recipes</h2>
+<p>On the <b>Crafting</b> tab, add a block for each item, choose its recipe type and fill in the grid. The item picker has every vanilla item. For items from a mod, import its <code>.jar</code> and its recipes appear on the board.</p>
+<h2>2. Check them</h2>
+<p>Click <b>Check recipes</b>. It points out recipes with no ingredients, items from your own mod that nothing makes, and recipes that go round in a loop.</p>
+<h2>3. Export the script</h2>
+<p>Click <b>Import / Export</b>, find <b>KubeJS</b>, then <b>Copy</b> or <b>Save .js</b>. The script looks like this:</p>
+<pre><code>ServerEvents.recipes(event => {
+  event.shaped('mymod:ruby_sword', ['R', 'R', 'S'], { R: 'mymod:ruby', S: 'minecraft:stick' }).id('mymod:ruby_sword')
+  event.smelting('mymod:ruby', 'mymod:ruby_ore').xp(0.7).cookingTime(200).id('mymod:ruby')
+})</code></pre>
+<h2>4. Add it to your pack</h2>
+<ol>
+  <li>Put the file in <code>kubejs/server_scripts/</code> in your instance or server.</li>
+  <li>Run <code>/reload</code>.</li>
+  <li>If a recipe is missing, look in <code>logs/kubejs/server.log</code>.</li>
+</ol>
+<h2>What it covers</h2>
+<ul>
+  <li>Shaped, shapeless, smelting, blasting, smoking, campfire, stonecutting and smithing recipes.</li>
+  <li>KubeJS 6 (Minecraft 1.20.1) and KubeJS 7 (1.21).</li>
+  <li>Custom machine recipes are written as comments with the inputs, time and energy, because each machine mod has its own KubeJS addon. Brewing isn't exported as a recipe either.</li>
+  <li>The script adds recipes. It doesn't remove the originals, so add your own <code>event.remove</code> lines for those.</li>
+</ul>
+<p>The same board also exports CraftTweaker scripts and datapacks. Next: <a href="ftb-quests-export.html">how to make FTB Quests chapters</a>.</p>
+<div class="guide-cta">
+  <p><b>RecipeStudio is a free Windows app.</b> No account, no paid features.</p>
+  <div class="btn-row"><a class="btn primary dl" href="./#download">Download for Windows</a><a class="btn" href="example.html">See an example plan</a></div>
+</div>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> RecipeStudio</span><a href="./">Home</a><a href="./#guides">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+  <a href="https://www.instagram.com/forgetfulstudio1/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/Forgetfl_Studio" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@ForgetfulStudio" target="_blank" rel="noopener">YouTube</a><span data-contact=""></span><span class="fine">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></div></footer>
+<script src="common.js"></script>
+</body></html>

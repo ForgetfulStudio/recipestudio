@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to plan a Minecraft modpack · RecipeStudio</title>
+<meta name="description" content="A simple way to plan a Minecraft modpack before you write scripts: pick a goal, map the recipes, check for dead ends, draw the quests and split up the work.">
+<meta property="og:title" content="How to plan a Minecraft modpack">
+<meta property="og:description" content="A simple way to plan a Minecraft modpack before you write scripts: pick a goal, map the recipes, check for dead ends, draw the quests and split up the work.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;600;700&amp;family=IBM+Plex+Mono&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="site-config.js"></script>
+<link rel="canonical" href="https://recipestudio.dev/plan-a-modpack.html">
+<meta property="og:url" content="https://recipestudio.dev/plan-a-modpack.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RecipeStudio">
+<meta property="og:image" content="https://recipestudio.dev/img/crafting.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./"><img src="icon.png" alt="">RECIPESTUDIO</a><nav class="links" aria-label="Main"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#faq">FAQ</a><a class="btn primary" href="./#download">Download</a></nav></div></header>
+<main class="legal guide">
+<p class="eyebrow">Guide</p>
+<h1>How to plan a Minecraft modpack</h1>
+<p>Most modpack problems are planning problems: an item nobody can make, a machine that comes too early, a quest that needs something from three chapters later. They're easy to fix on a plan and slow to fix in scripts.</p>
+<h2>1. Decide what the player is working towards</h2>
+<p>Write one sentence: "The player starts with ___ and finishes by ___." Then pick three to six milestones in between, such as first metal, first power, a new dimension and a boss. These become your chapters.</p>
+<h2>2. Choose mods for the milestones</h2>
+<p>For each mod, note which milestone it belongs to. If it fits none, leave it out. If two mods add the same ore or machine, decide now which one the pack uses.</p>
+<h2>3. Map the key recipes</h2>
+<p>Start from each milestone item and work backwards to raw materials. You only need the recipes you change, plus those that lead to a milestone. A diagram works better than a list here, because you can see what depends on what.</p>
+<div class="frame zoom"><img src="img/crafting.png" alt="A recipe diagram: ore becomes ruby, which becomes a sword, a pickaxe and a block" loading="lazy"></div>
+<h2>4. Look for dead ends</h2>
+<ul>
+  <li>Is there an ingredient nothing makes?</li>
+  <li>Does a recipe need itself somewhere down the chain?</li>
+  <li>Is there a material that no recipe uses?</li>
+  <li>Can the player skip a milestone with a cheaper recipe from another mod?</li>
+</ul>
+<p>In RecipeStudio, <b>Check recipes</b> helps with the first three. The last one needs your own eye.</p>
+<h2>5. Draw the quests from the same plan</h2>
+<p>Give each milestone a chapter, and each important recipe a quest. Quests should follow the same order as the recipes. See <a href="ftb-quests-export.html">how to make FTB Quests chapters on a visual map</a>.</p>
+<div class="frame zoom"><img src="img/quests.png" alt="A quest chapter drawn as connected hexagons" loading="lazy"></div>
+<h2>6. Export, play, adjust</h2>
+<p>Turn the plan into files: a datapack, or a <a href="kubejs-recipe-generator.html">KubeJS script</a>. Play the first milestone yourself before building the next one. It's the quickest way to find out that something takes too long.</p>
+<h2>7. Split the work</h2>
+<p>If you're a team, give every item, mob and quest a status and a name, so two people don't make the same texture.</p>
+<div class="frame zoom"><img src="img/tasks.png" alt="A task board with the columns Idea, In progress, Textured, Coded and Tested" loading="lazy"></div>
+<div class="guide-cta">
+  <p><b>RecipeStudio is a free Windows app.</b> No account, no paid features.</p>
+  <div class="btn-row"><a class="btn primary dl" href="./#download">Download for Windows</a><a class="btn" href="example.html">See an example plan</a></div>
+</div>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> RecipeStudio</span><a href="./">Home</a><a href="./#guides">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+  <a href="https://www.instagram.com/forgetfulstudio1/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/Forgetfl_Studio" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@ForgetfulStudio" target="_blank" rel="noopener">YouTube</a><span data-contact=""></span><span class="fine">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></div></footer>
+<script src="common.js"></script>
+</body></html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make FTB Quests chapters visually · RecipeStudio</title>
+<meta name="description" content="Draw a Minecraft quest line as a map, add tasks and rewards, and export it as FTB Quests .snbt chapter files for 1.21 or 1.20.1. Free, step by step.">
+<meta property="og:title" content="How to make FTB Quests chapters visually">
+<meta property="og:description" content="Draw a Minecraft quest line as a map, add tasks and rewards, and export it as FTB Quests .snbt chapter files for 1.21 or 1.20.1. Free, step by step.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;600;700&amp;family=IBM+Plex+Mono&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="site-config.js"></script>
+<link rel="canonical" href="https://recipestudio.dev/ftb-quests-export.html">
+<meta property="og:url" content="https://recipestudio.dev/ftb-quests-export.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RecipeStudio">
+<meta property="og:image" content="https://recipestudio.dev/img/quests.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./"><img src="icon.png" alt="">RECIPESTUDIO</a><nav class="links" aria-label="Main"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#faq">FAQ</a><a class="btn primary" href="./#download">Download</a></nav></div></header>
+<main class="legal guide">
+<p class="eyebrow">Guide</p>
+<h1>Make FTB Quests chapters on a visual map</h1>
+<p>FTB Quests stores each chapter as an <code>.snbt</code> text file. RecipeStudio lets you draw the chapter as a map outside the game, then writes those files for you.</p>
+<div class="frame zoom"><img src="img/quests.png" alt="A quest chapter in RecipeStudio, drawn as connected hexagons" loading="lazy"></div>
+<h2>1. Draw the chapter</h2>
+<ol>
+  <li>Open the <b>Quests</b> tab and click <b>+ Chapter</b>.</li>
+  <li>Double-click the board to add a quest.</li>
+  <li>Drag the dot on a quest's right onto another quest. The second quest then needs the first. Requirements can't go round in a loop.</li>
+</ol>
+<h2>2. Add tasks and rewards</h2>
+<p>Click a quest to edit it. Tasks can be getting an item, killing a mob, visiting a dimension, biome or structure, earning an advancement or reaching an XP level, or a simple checkmark. Rewards can be items, XP, XP levels or a command.</p>
+<h2>3. Export the files</h2>
+<ol>
+  <li>Click <b>Import / Export</b> and find <b>FTB Quests</b>.</li>
+  <li>Choose <b>Minecraft 1.21</b> or <b>Minecraft 1.20.1</b>. The two versions write items differently, so pick the one your pack uses.</li>
+  <li>Click <b>Save .zip</b>.</li>
+</ol>
+<h2>4. Put them in your pack</h2>
+<ol>
+  <li>Make a copy of your <code>config/ftbquests</code> folder first, as a backup.</li>
+  <li>Copy the <code>config</code> folder from the .zip into your Minecraft instance or server. The chapters go in <code>config/ftbquests/quests/chapters/</code>.</li>
+  <li>Run <code>/ftbquests reload</code>, or restart the game.</li>
+</ol>
+<h2>Good to know</h2>
+<ul>
+  <li>Quest IDs stay the same each time you export, so you can change a chapter and export it again without giving every quest a new ID.</li>
+  <li>Exporting replaces a chapter file with the same name. Changes you made to that chapter inside the game would be lost.</li>
+  <li>Pictures and colours on the map are for planning. In the game, FTB Quests shows each quest's icon item.</li>
+  <li>An item task that uses a tag becomes a checkmark task.</li>
+</ul>
+<p>Not using FTB Quests? The same map also exports as vanilla advancements, with one tab per chapter. Next: <a href="plan-a-modpack.html">how to plan a modpack</a>.</p>
+<div class="guide-cta">
+  <p><b>RecipeStudio is a free Windows app.</b> No account, no paid features.</p>
+  <div class="btn-row"><a class="btn primary dl" href="./#download">Download for Windows</a><a class="btn" href="example.html">See an example plan</a></div>
+</div>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> RecipeStudio</span><a href="./">Home</a><a href="./#guides">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+  <a href="https://www.instagram.com/forgetfulstudio1/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/Forgetfl_Studio" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@ForgetfulStudio" target="_blank" rel="noopener">YouTube</a><span data-contact=""></span><span class="fine">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></div></footer>
+<script src="common.js"></script>
+</body></html>
